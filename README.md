@@ -105,7 +105,8 @@ Dr. Eman Abdel Latif
 The project's documentation and design work are organized into the following resources:
 
 - [View Synapse Sitemap & Information Architecture](https://www.figma.com/board/89vQNHtqVxrujQkxI4bJmP/Synapse?node-id=0-1\&t=zwdYBlq8zv6c1oFi-1)
-- [View Synapse Project Files](https://drive.google.com/drive/folders/1nLnIN3G3K5fSxhuFzkqTAPonNY9SV96o?usp=sharing)
+-  [View Synapse UI wireframes for Desktop app](https://www.figma.com/design/ez8mIjoRb3xnkHhrBoCLsz/Synapse?t=QkNBjN5YKTqyydrb-1)
+- [View Synapse UI wireframes for mobile app](https://www.figma.com/design/OMBaMAVVadPHKKC8PDMn42/Synapse-Mobile-App?node-id=0-1&p=f&t=ihIUzKwI25U6WqWw-0)
 
 ### What's Included?
 

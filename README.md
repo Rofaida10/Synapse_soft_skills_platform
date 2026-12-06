@@ -1,4 +1,4 @@
-# Synapse – AI-Powered Soft Skills Development Platform
+# Synapse – AI-Powered Soft Skills Platform
 
 ## 1. Project Name
 

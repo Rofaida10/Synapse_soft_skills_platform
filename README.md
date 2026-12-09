@@ -79,8 +79,8 @@ The team works collaboratively across different stages of the project. Responsib
 
 - **Project Planning:** Organizing tasks, setting priorities, and following up on project progress.
 - **UX Research:** Conducting surveys, interviews, market research, and competitor analysis.
-- **UX Analysis:** Analyzing research findings, creating personas and empathy maps, and identifying user problems.
-- **UX Design:** Working on user journeys, card sorting, information architecture, sitemaps, and user flows.
+- **UX Analysis:** Analyzing research findings, creating personas and identifying user problems.
+- **UX Design:** Working on card sorting, information architecture, sitemaps, and user flows.
 - **UI Design:** Creating the visual design, design system, and platform screens using Figma.
 - **Prototyping & Testing:** Building prototypes, preparing usability tests, collecting feedback, and improving the design.
 
